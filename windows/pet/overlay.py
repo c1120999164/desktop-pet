@@ -220,7 +220,8 @@ def render_snapshot(path: str, mode: str = "idle") -> None:
     painter = QPainter(image)
     draw_band(painter, model)
     painter.end()
-    image.save(path)
+    if not image.save(path):
+        raise RuntimeError(f"failed to write snapshot: {path}")
     app.quit()
 
 

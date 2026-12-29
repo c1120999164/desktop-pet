@@ -48,9 +48,14 @@ jobs:
         run: |
           $exe = Join-Path (Get-Location) "dist\桌面小宠物.exe"
           if (!(Test-Path $exe)) { throw "exe missing: $exe" }
-          & $exe --snapshot smoke.png --mode ensemble
-          if ($LASTEXITCODE -ne 0) { throw "exe exited with $LASTEXITCODE" }
-          if (!(Test-Path "smoke.png")) { throw "snapshot was not written" }
+          $snapshot = Join-Path (Get-Location) "smoke.png"
+          $proc = Start-Process -FilePath $exe -ArgumentList @("--snapshot", $snapshot, "--mode", "ensemble") -WorkingDirectory (Get-Location) -Wait -PassThru
+          if ($proc.ExitCode -ne 0) {
+            $log = "$snapshot.log"
+            if (Test-Path $log) { Get-Content $log | Write-Host }
+            throw "exe exited with $($proc.ExitCode)"
+          }
+          if (!(Test-Path $snapshot)) { throw "snapshot was not written" }
           $item = Get-Item "dist\桌面小宠物.exe"
           Write-Host ("exe bytes: " + $item.Length)
 
