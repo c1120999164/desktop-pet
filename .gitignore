@@ -1,0 +1,13 @@
+.build/
+DesktopPet.app/
+桌面小宠物.app/
+.swiftpm/
+*.xcuserstate
+.DS_Store
+__pycache__/
+*.pyc
+windows/build/
+windows/dist/
+windows/*.spec
+windows/smoke.png
+
