@@ -2,21 +2,13 @@
 
 和 Mac 版同一套乐队：鼓手、吉他手、键盘手、主唱。平时在屏幕上闲逛，不出声。右下角有固定舞台。
 
-## 用 GitHub Actions 自动打包
+## 直接使用
 
-把项目推到 GitHub 后，打开 Actions，等 `Windows build` 跑完。下载产物 `桌面小宠物-windows`，里面就是双击即用的 `桌面小宠物.exe`。
-
-## 在 Windows 上打出双击即用的 exe
-
-电脑需要先安装 Python 3.10 或更新版本，安装时勾选 Add python.exe to PATH。
-
-双击 `build_exe.bat`。打好后，程序在：
-
-```text
-dist\桌面小宠物.exe
-```
-
-把这个 exe 拷到任意文件夹，双击就能用。它不进任务栏，看屏幕右下角托盘里的 🎸。
+1. 打开 https://github.com/c1120999164/desktop-pet/releases/latest
+2. 下载 `桌面小宠物.exe`
+3. 放到任意文件夹，双击运行
+4. 如果出现「Windows 已保护你的电脑」，点 **更多信息**，再点 **仍要运行**
+5. 程序不进任务栏。看屏幕右下角托盘里的 `🎸`
 
 ## 玩法
 
@@ -25,6 +17,16 @@ dist\桌面小宠物.exe
 - 有人正在 solo 时，右键他可以选 `兄弟们一起来！`
 - 托盘菜单可以显示 / 隐藏、solo、退出
 - 平时不出声，只有表演时才出声
+
+## 在 Windows 上自己打包
+
+电脑需要先安装 Python 3.10 或更新版本，安装时勾选 Add python.exe to PATH。
+
+双击 `build_exe.bat`。打好后，程序在：
+
+```text
+dist\桌面小宠物.exe
+```
 
 ## 开发时直接运行
 
