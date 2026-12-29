@@ -17,8 +17,8 @@ https://github.com/c1120999164/desktop-pet/releases/latest
 
 | 电脑 | 下载这个文件 | 解压后双击 |
 | --- | --- | --- |
-| Mac | `桌面小宠物-Mac.zip` | 文件夹里的 `桌面小宠物.app` |
-| Windows | `桌面小宠物.exe` | 这个 exe 本身 |
+| Mac | `DesktopPet-Mac.zip` | 文件夹里的 `桌面小宠物.app` |
+| Windows | `DesktopPet.exe` | 这个 exe 本身 |
 
 这个 Mac 安装包只能在 **Apple 芯片**（M1 / M2 / M3 / M4 及后续）上运行，系统需要 **macOS 13 或更新**。Intel Mac 打不开这份包。
 
@@ -37,7 +37,7 @@ https://github.com/c1120999164/desktop-pet/releases/latest
 ### 2. 下载并解压
 
 1. 打开 https://github.com/c1120999164/desktop-pet/releases/latest
-2. 在 Assets 里下载 `桌面小宠物-Mac.zip`
+2. 在 Assets 里下载 `DesktopPet-Mac.zip`
 3. 到「下载」文件夹，双击这个 zip，会得到一个 `桌面小宠物` 文件夹
 4. 打开这个文件夹，里面有 `桌面小宠物.app` 和 `打开说明.txt`
 
@@ -108,7 +108,7 @@ open /Applications/桌面小宠物.app
 ## Windows 安装
 
 1. 打开 https://github.com/c1120999164/desktop-pet/releases/latest
-2. 下载 `桌面小宠物.exe`
+2. 下载 `DesktopPet.exe`
 3. 放到任意文件夹，双击运行
 4. 如果 Windows 弹出「Windows 已保护你的电脑」，点 **更多信息**，再点 **仍要运行**
 5. 这个程序不进任务栏。看屏幕右下角托盘，找到 `🎸`

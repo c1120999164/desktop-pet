@@ -5,7 +5,7 @@
 ## 直接使用
 
 1. 打开 https://github.com/c1120999164/desktop-pet/releases/latest
-2. 下载 `桌面小宠物.exe`
+2. 下载 `DesktopPet.exe`
 3. 放到任意文件夹，双击运行
 4. 如果出现「Windows 已保护你的电脑」，点 **更多信息**，再点 **仍要运行**
 5. 程序不进任务栏。看屏幕右下角托盘里的 `🎸`
